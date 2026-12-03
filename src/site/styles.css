@@ -2447,20 +2447,17 @@ h3 {
 [data-theme="glassmorphism"] .feed-section,
 [data-theme="glassmorphism"] .sidebar {
   backdrop-filter: blur(20px) saturate(180%);
-  backdrop-filter: blur(20px) saturate(180%);
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-primary);
 }
 
 [data-theme="glassmorphism"] .article-item {
   backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
   background-color: var(--bg-tertiary);
   border: 1px solid var(--border-primary);
 }
 
 [data-theme="glassmorphism"] .article-item:hover {
-  backdrop-filter: blur(15px);
   backdrop-filter: blur(15px);
   background-color: var(--bg-hover);
   transform: translateY(-2px);
@@ -3234,7 +3231,6 @@ h3 {
 }
 
 [data-view="masonry-grid"] .article-item {
-  break-inside: avoid;
   break-inside: avoid;
   margin-bottom: 1.5rem;
   padding: 1.5rem;
